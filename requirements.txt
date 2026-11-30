@@ -1,0 +1,5 @@
+# Python 3.9+. Install opencv-contrib-python only: plain opencv-python lacks cv2.omnidir and cv2.aruco.
+numpy
+opencv-contrib-python
+scipy
+matplotlib

@@ -1,0 +1,83 @@
+{
+  "R": [
+    [
+      -0.3617756850372551,
+      0.9316231713688532,
+      0.0345921997633199
+    ],
+    [
+      0.023889634565634848,
+      0.04635760149136587,
+      -0.9986392031881626
+    ],
+    [
+      -0.9319590329387583,
+      -0.36045698682728894,
+      -0.03902719015310263
+    ]
+  ],
+  "t": [
+    -0.4245993779714845,
+    0.2024868292200197,
+    0.20757035486468495
+  ],
+  "camera_position_in_lidar": [
+    0.035,
+    0.461,
+    0.225
+  ],
+  "lens": {
+    "omni": "work/intrinsics/lens4_scaled_lam1.256_photopos.json",
+    "radial_a": -0.075,
+    "radial_b": 0.0,
+    "focal_scale_c": 1.007475617126409,
+    "model": "Mei model of the scaled file with m multiplied by c*(1 + a theta^2 + b theta^4)",
+    "fit": "a fixed at -0.075, focal scale c fitted (a borrowed from lens 6: boards only reach 22 deg off axis, a not measurable)"
+  },
+  "marker_error_median_px_raw_fisheye": 4.1085620131636444,
+  "captures": [
+    "s1793704492076",
+    "s1793704496129",
+    "s1793704500167",
+    "s1793704504221",
+    "s1793704508053",
+    "s1793704581307",
+    "s1793704585528",
+    "s1793704589628",
+    "s1793704593521",
+    "s1793704597347",
+    "s1793704631722",
+    "s1793704635445",
+    "s1793704639253",
+    "s1793704643053",
+    "s1793704647113",
+    "s1793704676141",
+    "s1793704680194",
+    "s1793704684037",
+    "s1793704687815",
+    "s1793704691740",
+    "s1793704705180",
+    "s1793704713173",
+    "s1793704717067",
+    "s1793704720826",
+    "s1793705095020",
+    "s1793705098843",
+    "s1793705102587",
+    "s1793705106474",
+    "s1793705110269",
+    "s1793705124352",
+    "s1793705128329",
+    "s1793705132359",
+    "s1793705136231",
+    "s1793705140011"
+  ],
+  "frames": "LiDAR x fwd,y left,z up -> OpenCV camera (same axes as the omni/fisheye camera)",
+  "note": "board session 3 Nov 2026 (session_20261103_164005); rotation fitted on 34 captures, camera position fixed from the photos",
+  "yaw_fix": {
+    "deg": 1.7,
+    "from_file": "extrinsic_L1_lens4_fisheye.json",
+    "how": "R = R_orig @ Rz(-deg) about the LiDAR vertical through the lens centre; camera position unchanged",
+    "evidence": "median street-edge yaw offset over M03, M34, M35 (21 Jul 2026) and run_20260526_085347_7039 (26 May 2026)",
+    "reliability": "moderate: helps on 26 May, mixed on July clips"
+  }
+}

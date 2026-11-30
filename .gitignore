@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+dist/
+.venv/
+# data and outputs never go in the repo
+*.mp4
+*.pcap
+*.pcapng
+*.npz
+*.pkl
+out/
+runs/

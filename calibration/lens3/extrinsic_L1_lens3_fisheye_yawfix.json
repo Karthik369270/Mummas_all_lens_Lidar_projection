@@ -1,0 +1,70 @@
+{
+  "R": [
+    [
+      0.4559667514171713,
+      0.8891210112413453,
+      0.039473395739903716
+    ],
+    [
+      -0.05534710276297643,
+      0.07259419053515548,
+      -0.9958246741853156
+    ],
+    [
+      -0.8882741805421432,
+      0.45187820357892133,
+      0.08231080920797029
+    ]
+  ],
+  "t": [
+    -0.4347251365233396,
+    0.19253177845169356,
+    -0.19574618760270104
+  ],
+  "camera_position_in_lidar": [
+    0.035,
+    0.461,
+    0.225
+  ],
+  "lens": {
+    "omni": "work/intrinsics/lens3_scaled_lam0.966_drawingpos.json",
+    "radial_a": -0.0966,
+    "radial_b": 0.0,
+    "focal_scale_c": 0.9554456610468716,
+    "model": "Mei model of the scaled file with m multiplied by c*(1 + a theta^2 + b theta^4)",
+    "fit": "a fixed at -0.0966, focal scale c fitted"
+  },
+  "marker_error_median_px_raw_fisheye": 6.66477421986371,
+  "captures": [
+    "s1790062638813",
+    "s1790062642686",
+    "s1790062650476",
+    "s1790062654527",
+    "s1790062682069",
+    "s1790062690138",
+    "s1790062693844",
+    "s1790062703328",
+    "s1790062707240",
+    "s1790062728105",
+    "s1790062750669",
+    "s1790062754788",
+    "s1790062769989",
+    "s1790062774016",
+    "s1790062841544",
+    "s1790062845340",
+    "s1790062890051",
+    "s1790062893976",
+    "s1790062926883",
+    "s1790062930726",
+    "s1790062940982"
+  ],
+  "frames": "LiDAR x fwd,y left,z up -> OpenCV camera (same axes as the omni/fisheye camera)",
+  "note": "rotation refitted with the radial term; camera position fixed from the photos",
+  "yaw_fix": {
+    "deg": -1.5,
+    "from_file": "extrinsic_L1_lens3_fisheye.json",
+    "how": "R = R_orig @ Rz(-deg) about the LiDAR vertical through the lens centre; camera position unchanged",
+    "evidence": "median street-edge yaw offset over M03, M34, M35 (21 Jul 2026) and run_20260526_085347_7039 (26 May 2026)",
+    "reliability": "uncertain: clips disagree by up to 3 deg (rear low rings blocked)"
+  }
+}

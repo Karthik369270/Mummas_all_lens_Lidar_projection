@@ -1,0 +1,50 @@
+{
+  "R": [
+    [
+      -0.9967565885079763,
+      -0.0795605872864572,
+      0.012100256880517753
+    ],
+    [
+      -0.015591058748684536,
+      0.043402245345322644,
+      -0.9989360159620232
+    ],
+    [
+      0.07895075777366267,
+      -0.9958847112239541,
+      -0.04450190779445309
+    ]
+  ],
+  "t": [
+    0.06884135353871945,
+    0.20529785554346544,
+    0.4663525046059166
+  ],
+  "camera_position_in_lidar": [
+    0.035,
+    0.461,
+    0.225
+  ],
+  "lens": {
+    "omni": "work/intrinsics/lens5_scaled_lam1.162_drawingpos.json",
+    "radial_a": -0.06720158322375591,
+    "radial_b": 0.0,
+    "focal_scale_c": 1.0,
+    "model": "Mei model of the scaled file with m multiplied by c*(1 + a theta^2 + b theta^4)",
+    "fit": "a fitted"
+  },
+  "marker_error_median_px_raw_fisheye": 3.968737256511151,
+  "captures": [
+    "s1790063210895",
+    "s1790063214728",
+    "s1790063233370",
+    "s1790063256019",
+    "s1790063260102",
+    "s1790063437578",
+    "s1790063536887",
+    "s1790063540586"
+  ],
+  "frames": "LiDAR x fwd,y left,z up -> OpenCV camera (same axes as the omni/fisheye camera)",
+  "note": "rotation refitted with the radial term; camera position fixed from the photos"
+}

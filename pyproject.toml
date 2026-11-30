@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mummas-lidar-camera"
+version = "1.0.0"
+description = "LiDAR (VLP-16) to Insta360 Pro 2 six-lens calibration and LiDAR projection on lens and stitched 360 video"
+requires-python = ">=3.9"
+dependencies = ["numpy", "opencv-contrib-python", "scipy", "matplotlib"]
+
+[project.scripts]
+mummas-calibrate = "mummas_lidar_camera.calibrate:main"
+mummas-project = "mummas_lidar_camera.project:main"
+
+[tool.setuptools]
+packages = ["mummas_lidar_camera"]
+
+[tool.setuptools.package-data]
+mummas_lidar_camera = ["board_scripts/*.py"]

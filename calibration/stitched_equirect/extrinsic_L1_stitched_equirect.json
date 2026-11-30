@@ -1,0 +1,111 @@
+{
+  "R": [
+    [
+      0.0,
+      -1.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      -1.0
+    ],
+    [
+      1.0,
+      0.0,
+      0.0
+    ]
+  ],
+  "t": [
+    0.461,
+    0.225,
+    -0.035
+  ],
+  "camera_position_in_lidar": [
+    0.035,
+    0.461,
+    0.225
+  ],
+  "model": "equirectangular spherical camera",
+  "image_size": {
+    "w": 3840,
+    "h": 1920
+  },
+  "projection": "p = R @ p_lidar + t;  lon = atan2(p_x, p_z);  lat = asin(-p_y / |p|);  u = (lon / (2 pi) + 0.5) * w;  v = (0.5 - lat / pi) * h",
+  "axes": "pano camera: z = LiDAR x (forward, image centre), x = -LiDAR y (right), y = -LiDAR z (down)",
+  "stitch": {
+    "radius_m": 10.0,
+    "tau_deg": 1.5,
+    "offsets_frames": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "lenses": {
+      "1": {
+        "omni": "F:\\Karthik_Lidar\\Calib_Check\\FINAL_extrinsics_L1_all_lenses\\lens1\\lens1_scaled_lam1.304_omni.json",
+        "radial_a": 0.0,
+        "focal_scale_c": 1.0,
+        "camera_position": [
+          -0.05844118591811095,
+          0.569139226911968,
+          0.1692673955672688
+        ]
+      },
+      "2": {
+        "omni": "F:\\Karthik_Lidar\\Calib_Check\\FINAL_extrinsics_L1_all_lenses\\lens2\\lens2_scaled_lam1.224_omni.json",
+        "radial_a": -0.09655511300705089,
+        "focal_scale_c": 1.0,
+        "camera_position": [
+          0.03500000000000002,
+          0.461,
+          0.22499999999999995
+        ]
+      },
+      "3": {
+        "omni": "F:\\Karthik_Lidar\\Calib_Check\\FINAL_extrinsics_L1_all_lenses\\lens3\\lens3_scaled_lam0.966_omni.json",
+        "radial_a": -0.0966,
+        "focal_scale_c": 0.9554456610468716,
+        "camera_position": [
+          0.03500000000000003,
+          0.4610000000000001,
+          0.22500000000000003
+        ]
+      },
+      "4": {
+        "omni": "F:\\Karthik_Lidar\\Calib_Check\\FINAL_extrinsics_L1_all_lenses\\lens4\\lens4_scaled_lam1.256_omni.json",
+        "radial_a": -0.075,
+        "focal_scale_c": 1.007475617126409,
+        "camera_position": [
+          0.03500000000000004,
+          0.4610000000000002,
+          0.22500000000000003
+        ]
+      },
+      "5": {
+        "omni": "F:\\Karthik_Lidar\\Calib_Check\\FINAL_extrinsics_L1_all_lenses\\lens5\\lens5_scaled_lam1.162_omni.json",
+        "radial_a": -0.06720158322375591,
+        "focal_scale_c": 1.0,
+        "camera_position": [
+          0.03500000000000001,
+          0.461,
+          0.22500000000000003
+        ]
+      },
+      "6": {
+        "omni": "F:\\Karthik_Lidar\\Calib_Check\\FINAL_extrinsics_L1_all_lenses\\lens6\\lens6_scaled_lam1.244_omni.json",
+        "radial_a": -0.07545371948453933,
+        "focal_scale_c": 1.0,
+        "camera_position": [
+          0.035000000000000024,
+          0.4610000000000001,
+          0.225
+        ]
+      }
+    }
+  },
+  "note": "Exact for the panorama made by stitch_lidar_equirect.py (same lens files, extrinsics, O). Not valid for Insta360's own stitched video (different, unknown geometry)."
+}
